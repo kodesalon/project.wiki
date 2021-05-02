@@ -34,7 +34,5 @@
 - master <-> develop <-> feature
 
 ### 이번주 목표
-- 환경 구축
-- 문서 작성 틀
-- 
-
+- 환경 구축 : Mysql 5.7, Rest Docs 설정(+ Mockito), Logback 설정
+- 문서 작성 틀 : 이슈 컨벤션, git flow, Wiki 컨벤션, branch명 컨벤션
