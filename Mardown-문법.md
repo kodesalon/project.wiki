@@ -112,3 +112,32 @@ _기울여 쓰기_
 코드 블록 안에 백틱 3개
 ```
 ````
+## 7. 링크
+인라인 링크와 URL 링크를 사용하여 나타낼 수 있음
+```
+인라인 링크  
+[마크다운 문법](https://github.com/kodesalon/project/wiki/Mardown-%EB%AC%B8%EB%B2%95)  
+URL 링크
+<https://github.com/kodesalon/project/wiki/Mardown-%EB%AC%B8%EB%B2%95>  
+```
+인라인 링크  
+[마크다운 문법](https://github.com/kodesalon/project/wiki/Mardown-%EB%AC%B8%EB%B2%95)  
+URL 링크  
+<https://github.com/kodesalon/project/wiki/Mardown-%EB%AC%B8%EB%B2%95>  
+## 8. 수평선
+`*`이나 `-`, `_`를 3개 이상 입력하여 작성
+```
+***
+----
+__ __ __ __
+```
+***
+----
+__ __ __ __
+## 9. 이미지 링크
+```
+![이미지 설명](이미지 링크)
+![고양이](https://cdn.pixabay.com/photo/2019/03/13/08/29/cat-4052454_1280.jpg)
+```
+![이미지 설명](이미지 링크)
+![고양이](https://cdn.pixabay.com/photo/2019/03/13/08/29/cat-4052454_1280.jpg)
