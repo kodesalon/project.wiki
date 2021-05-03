@@ -1,2 +1,2 @@
 # Basic
-https://github.com/kodesalon/project/wiki
+* [home] (https://github.com/kodesalon/project/wiki)
