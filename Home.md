@@ -29,10 +29,13 @@
 - 게시물
 
 ### 컨벤션
-- 자바 컨벤션
-- 커밋 컨벤션
+- Java 컨벤션 : [캠퍼스 핵데이 Java 코딩 컨벤션](https://naver.github.io/hackday-conventions-java/)
+- Git commit 컨벤션 : [AngularJS Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
+
+### Git flow
+- [Git 브랜치 전략](https://velog.io/@jinuku/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5), [Git 브랜치의 종류 및 사용법 (5가지)](https://gmlwjd9405.github.io/2018/05/11/types-of-git-branch.html)
 - master <-> develop <-> feature
 
 ### 이번주 목표
 - 환경 구축 : Mysql 5.7, Rest Docs 설정(+ Mockito), Logback 설정
-- 문서 작성 틀 : 이슈 컨벤션, git flow, Wiki 컨벤션, branch명 컨벤션
+- 문서 작성 틀 : 이슈 컨벤션, Wiki 컨벤션, branch명 컨벤션
