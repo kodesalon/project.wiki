@@ -1,6 +1,6 @@
 ## 5.2(일)
 ### 사용하고 싶은 기술   
-- Spring boot 2.X
+- Spring boot 2.XX (Spring Event 포함)
 - JPA : Querydsl
 - Java 8 이상
 - Database : Mysql 5.7 이상, H2
