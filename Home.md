@@ -1,11 +1,12 @@
 ## 5.2(일)
 ### 사용하고 싶은 기술   
 - Spring boot 2.XX (Spring Event 포함)
-- JPA : Querydsl
+- JPA (Spring Data Jpa)
+- Querydsl
 - Java 8 이상
 - Database : Mysql 5.7 이상, H2
 - API Docs : Swagger / Rest docs
-- Aws : RDS(+Cluster 구축), EC2, Launch template, S3, Auto scaling group, Targer group, Load balancer, Route 53, Code deploy
+- Aws : RDS(+Cluster 구축), EC2, Launch template, AMI, S3, Auto scaling group, Target group, Load balancer, Route 53, Code deploy
 - CI : Travis / Jenkins
 - ELK
 - Logback : [Logback 성훈 1](https://www.notion.so/seonghun127/Spring-logback-1-0c0a2a511cd44c0ba3b79e3df2d2716f), [Logback 성훈 2](https://www.notion.so/seonghun127/Spring-logback-2-a389d1c20c624b8ea17e10ce7d543cf8)
