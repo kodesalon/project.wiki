@@ -1,13 +1,13 @@
 Spring REST Docs를 사용하기 위해서 [Spring REST Docs - Spring io](https://docs.spring.io/spring-restdocs/docs/current/reference/html5/)를 기반으로 정리한 문서입니다.   
 실제 프로젝트에 적용하는 과정 및 결과 예제를 보시려면 [5. 예제](#5-예제)를 참고해주시면 됩니다.
 
--  [1. Spring REST Docs란?](#1spring-rest-docs란)
+-  [1. Spring REST Docs란?](#1-spring-rest-docs란)
 -  [2. Spring REST Docs를 사용하게 된 이유](#2-spring-rest-docs를-사용하게-된-이유)
 -  [3. 사용 방법](#3-사용-방법)
     - [1. 의존성 주입 (gradle 기준)](#1-의존성-주입-gradle-기준)
     - [2. 설정](#2-설정)
     - [3. RESTful 서비스 호출](#3-restful-서비스-호출)
-    - [4. 문서 조각 사용](4-문서-조각-사용)
+    - [4. 문서 조각 사용](#4-문서-조각-사용)
 -  [4. API 문서화하기](#4-api-문서화하기)
     - [1. Hypermedia](#1-hypermedia)
     - [2. Hypermedia 링크 형식](#2-hypermedia-링크-형식)
