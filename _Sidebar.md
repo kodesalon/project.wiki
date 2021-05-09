@@ -1,6 +1,7 @@
 ### Basic
 - [home](https://github.com/kodesalon/project/wiki)
 - [코딩 규칙 문서](https://github.com/kodesalon/project/wiki/%EC%BD%94%EB%94%A9-%EA%B7%9C%EC%B9%99-%EB%AC%B8%EC%84%9C)
+- [앞으로 정리해야할 주제](https://github.com/kodesalon/project/wiki/%EC%95%9E%EC%9C%BC%EB%A1%9C-%EC%A0%95%EB%A6%AC%ED%95%B4%EC%95%BC%ED%95%A0-%EC%A3%BC%EC%A0%9C)
 ### 회의록
 - [5월 3일](https://github.com/kodesalon/project/wiki/5%EC%9B%94-3%EC%9D%BC)
 ### 마크다운
