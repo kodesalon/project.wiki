@@ -9,3 +9,5 @@
 - [MySQL 다운그레이드](https://github.com/kodesalon/project/wiki/mysql-%EB%8B%A4%EC%9A%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C)
 ### API 문서 라이브러리
 - [Spring REST Docs](https://github.com/kodesalon/project/wiki/Spring-REST-Docs)
+### AWS
+- [AWS EC2](https://github.com/kodesalon/project/wiki/AWS-EC2)
