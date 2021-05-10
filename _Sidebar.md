@@ -13,3 +13,5 @@
 - [Spring REST Docs](https://github.com/kodesalon/project/wiki/Spring-REST-Docs)
 ### AWS
 - [AWS EC2](https://github.com/kodesalon/project/wiki/AWS-EC2)
+### Log
+- [Logback 설정](https://github.com/kodesalon/project/wiki/Logback-%EC%84%A4%EC%A0%95)
