@@ -139,8 +139,8 @@
         7. `ll | grep config` : `config` 라는 이름이 들어간 파일 확인
 
             <img width="321" alt="ll | grep config" src="https://user-images.githubusercontent.com/44643805/117568017-8afb4380-b0f9-11eb-8e1b-c76bdf8c91bc.png">
-        8. `ssh springboot2-kodesalon` : ssh 접속
-
+        8. `ssh springboot2-kodesalon` : ssh 접속   
+            ![ec2 ssh connect](https://user-images.githubusercontent.com/44643805/118361227-61dd2600-b5c5-11eb-9a49-9f45770a4384.png)    
             <img width="395" alt="ssh connected" src="https://user-images.githubusercontent.com/44643805/117568035-964e6f00-b0f9-11eb-8d1a-95a32a75a59a.png">
 
             - 다음부터는 위의 명령어를 통해서만 접속하면 된다.
