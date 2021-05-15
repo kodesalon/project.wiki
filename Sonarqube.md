@@ -22,7 +22,10 @@
 
 ## 2. 설치 및 실행
 
-- EC2(Amazon Linux 2)에 접속이 되어있으며 Nginx를 reverse proxy로 사용하고 있다는 전제하에 설치 진행
+- 환경
+    - EC2(Amazon Linux 2 AMI)
+    - Nginx(1.18.0)
+    - Jenkins 2021.5.14 기준 [https://pkg.jenkins.io/redhat-stable/](https://pkg.jenkins.io/redhat-stable/) 최신 stable 버전
 
 ### 1. Sonarqube 설치
 
