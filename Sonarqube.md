@@ -26,6 +26,7 @@
     - EC2(Amazon Linux 2 AMI)
     - Nginx(1.18.0)
     - Jenkins 2021.5.14 기준 [https://pkg.jenkins.io/redhat-stable/](https://pkg.jenkins.io/redhat-stable/) 최신 stable 버전
+    - JDK(openjdk version "11.0.11") java-11-amazon-corretto로 설치
 
 ### 1. Sonarqube 설치
 
