@@ -22,7 +22,7 @@
 
 ## 2. 설치 및 실행
 
-- EC2에 접속이 되어있으며 Nginx를 reverse proxy로 사용하고 있다는 전제하에 설치 진행
+- EC2(Amazon Linux 2)에 접속이 되어있으며 Nginx를 reverse proxy로 사용하고 있다는 전제하에 설치 진행
 
 ### 1. Sonarqube 설치
 
