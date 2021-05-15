@@ -180,7 +180,7 @@
 
     <img width="640" alt="sonarqube generated token" src="https://user-images.githubusercontent.com/44643805/118358710-0a39bd00-b5bb-11eb-8403-e482cc6bfc8e.png">
 
-9. IntelliJ `gradle` 에 좌측 상단에 표시된 `sonarqube` 플러그인 추가
+9. (선택) IntelliJ gradle 에서 sonarqube를 실행하고 싶다면 좌측 상단에 표시된 sonarqube 플러그인 추가 및 실행
 
     <img width="1204" alt="sonarqube project" src="https://user-images.githubusercontent.com/44643805/118358720-158ce880-b5bb-11eb-903a-3666bc65c6d3.png">
 
