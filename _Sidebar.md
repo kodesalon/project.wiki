@@ -14,6 +14,7 @@
 - [Spring REST Docs](https://github.com/kodesalon/project/wiki/Spring-REST-Docs)
 ### CI/CD
 - [AWS EC2](https://github.com/kodesalon/project/wiki/AWS-EC2)
+- [AWS RDS](https://github.com/kodesalon/project/wiki/RDS)
 - [Jenkins](https://github.com/kodesalon/project/wiki/Jenkins)
 - [Sonarqube](https://github.com/kodesalon/project/wiki/Sonarqube)
 ### Log
