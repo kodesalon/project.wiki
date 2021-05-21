@@ -37,13 +37,13 @@
 9. `nginx -v` : 버전 확인
 
     <img width="253" alt="ec2 nginx version" src="https://user-images.githubusercontent.com/44643805/118359772-0197b580-b5c0-11eb-9924-e7604f5ff1df.png">
-
-10. `sudo servcie nginx start` : nginx 실행 (= `systemctl start nginx.service`)
-11. `sudo servcie nginx status` : nginx 상태 확인 (= `systemctl status nginx.service`)
+10. `sudo servcie nginx enable` : 부팅 시 nginx 실행 (= `systemctl enable nginx.service`)
+11. `sudo servcie nginx start` : nginx 실행 (= `systemctl start nginx.service`)
+12. `sudo servcie nginx status` : nginx 상태 확인 (= `systemctl status nginx.service`)
 
     ![ec2 nginx status](https://user-images.githubusercontent.com/44643805/118359782-0c524a80-b5c0-11eb-9c2f-9098f4ca54a8.png)
 
-12. `sudo vim /etc/nginx/nginx.conf` : nginx 설정 파일 열기
+13. `sudo vim /etc/nginx/nginx.conf` : nginx 설정 파일 열기
     - 80번 포트(Nginx)로 들어올 시 8080번 포트(Jenkins)로 연결해주는 아래의 설정을 추가해줘야 한다.
     - AWS EC2 메인 창 - 보안 그룹 - EC2에 연결되는 보안 그룹의 인바운드 규칙 편집을 통해서 8080 포트를 제거하고 80(HTTP), 443(HTTPS) 포트를 추가해준다.   
 
@@ -60,23 +60,23 @@
 
     <img width="467" alt="ec2 nginx conf" src="https://user-images.githubusercontent.com/44643805/118359798-170cdf80-b5c0-11eb-872d-32686f4a795d.png">
 
-13. `sudo servcie nginx restart` : nginx 재실행 (= `systemctl restart nginx.service`)
+14. `sudo servcie nginx restart` : nginx 재실행 (= `systemctl restart nginx.service`)
 
-14. 브라우저에서 `http://EC2's public ip` : 입력하면 Jenkins로 접속
+15. 브라우저에서 `http://EC2's public ip` : 입력하면 Jenkins로 접속
 
     ![ec2 jenkins access](https://user-images.githubusercontent.com/44643805/118359807-1e33ed80-b5c0-11eb-8886-063acbb60266.png)
 
     - `sudo vi /var/lib/jenkins/secrets/initialAdminPassword` : 해당 명령어 입력하면 보이는 초기 접속 패스워드를 위에 브라우저에 입력
-15. Jenkins 설치
+16. Jenkins 설치
     - 좌측의 `install suggested plugins` 설치
 
     ![ec2 jenkins install plugin](https://user-images.githubusercontent.com/44643805/118359875-5c311180-b5c0-11eb-9296-ad6f4e7ace67.png)
 
-16. 관리자 계정 생성
+17. 관리자 계정 생성
 
     ![ec2 jenkins admin create](https://user-images.githubusercontent.com/44643805/118359929-7b2fa380-b5c0-11eb-98ee-d5fa505dbb43.png)
 
-17. URL 설정
+18. URL 설정
     - 추후 변경 가능
 
         ![ec2 jenkins url](https://user-images.githubusercontent.com/44643805/118359934-808cee00-b5c0-11eb-978d-9b69cce230c3.png)
