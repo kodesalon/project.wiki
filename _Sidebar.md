@@ -17,6 +17,7 @@
 ### CI/CD
 - [AWS EC2](https://github.com/kodesalon/project/wiki/AWS-EC2)
 - [AWS RDS](https://github.com/kodesalon/project/wiki/RDS)
+- [AWS CodeDeploy](https://github.com/kodesalon/project/wiki/CodeDeploy)
 - [Jenkins](https://github.com/kodesalon/project/wiki/Jenkins)
 - [Sonarqube](https://github.com/kodesalon/project/wiki/Sonarqube)
 ### Log
