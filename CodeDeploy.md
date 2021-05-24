@@ -1,4 +1,5 @@
 - [1. CodeDeploy란?](#1-codedeploy란)
+  * [1. CodeDeploy를 사용하는 이유](#1-codedeploy를-사용하는-이유)
 - [2. 설치](#2-설치)
   * [1. 배포용 EC2가 CodeDeploy를 연동받을 수 있게 하는 역할 생성](#1-배포용-ec2가-codedeploy를-연동받을-수-있게-하는-역할-생성)
   * [2. CodeDeploy에서 배포용 EC2에 접근 가능하게 하는 역할 생성](#2-codedeploy에서-배포용-ec2에-접근-가능하게-하는-역할-생성)
@@ -22,6 +23,14 @@
 
 - CodeDeploy 는 Amazon EC2 인스턴스, 온프레미스 인스턴스, 서버리스 Lambda 함수 또는 Amazon ECS 서비스로 애플리케이션 배포를 자동화하는 배포 서비스
     - [더 자세한 내용은 공식 홈페이지 참조](https://docs.aws.amazon.com/ko_kr/codedeploy/latest/userguide/welcome.html#welcome-deployment-overview-in-place)
+
+### 1. CodeDeploy를 사용하는 이유
+
+- 안정적으로 변경사항을 운영환경으로 자동 배포하기 위해서
+- 소프트웨어 릴리즈 주기를 더 빠르게 하기 위해서
+- 작게, 자주 배포를 하게 하여 한 번의 배포에 들어가는 비용, 위험을 줄이기 위해서
+- Github, Jenkins, AWS CodePipeline 등과 통합하여 사용 가능
+- 각 배포 버전에 대한 상세한 보고서 제공, 가동 중지 시간 최소화 등 AWS에서 제공하는 유용한 기능들이 많기 때문
 
 ## 2. 설치
 
