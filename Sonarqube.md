@@ -251,9 +251,11 @@
 
         <img width="629" alt="jenkins github username password credential" src="https://user-images.githubusercontent.com/44643805/118358943-022e4d00-b5bc-11eb-813b-d483c9f1b177.png">
 
-    3. `+refs/pull/*/head:refs/remotes/origin/pr/` 추가 및* 브랜치 설정
+    3. Refspec, 브랜치 설정
+    - `+refs/heads/*:refs/remotes/origin/* +refs/pull/${ghprbPullId}/*:refs/remotes/origin/pr/${ghprbPullId}/*` 추가 : PR, 브랜치 모두 빌드
+    - `${sha1}` 추가 : PR하는 브랜치를 의미
 
-        <img width="706" alt="jenkins sourcecode management" src="https://user-images.githubusercontent.com/44643805/118358948-09edf180-b5bc-11eb-92e9-02424d6deff0.png">
+    ![jenkins sourcecode management](https://user-images.githubusercontent.com/44643805/120655526-ba655c00-c4bd-11eb-88f5-3dd4055e5ebd.png)
 
 4. `빌드 유발` 탭에 `GitHub Pull Request Builder` 체크
     1. `Admin list` 추가
