@@ -252,10 +252,13 @@
         <img width="629" alt="jenkins github username password credential" src="https://user-images.githubusercontent.com/44643805/118358943-022e4d00-b5bc-11eb-813b-d483c9f1b177.png">
 
     3. Refspec, 브랜치 설정
+    - Name 항목에 `origin` 추가
+    - Refspec 항목에 `+refs/pull/${ghprbPullId}/*:refs/remotes/origin/pr/${ghprbPullId}/`* 추가 : PR 요청에 대해서만 빌드를 하겠다는 의미
     - `+refs/heads/*:refs/remotes/origin/* +refs/pull/${ghprbPullId}/*:refs/remotes/origin/pr/${ghprbPullId}/*` 추가 : PR, 브랜치 모두 빌드
-    - `${sha1}` 추가 : PR하는 브랜치를 의미
+- Branch Specifier에 `${sha1}` 추가 : PR하는 브랜치 모두를 의미
 
-    ![jenkins sourcecode management](https://user-images.githubusercontent.com/44643805/120655526-ba655c00-c4bd-11eb-88f5-3dd4055e5ebd.png)
+    ![jenkins sourcecode management](https://user-images.githubusercontent.com/44643805/120679089-c0663780-c4d3-11eb-90a6-1f47d82752b4.png)
+
 
 4. `빌드 유발` 탭에 `GitHub Pull Request Builder` 체크
     1. `Admin list` 추가
@@ -263,8 +266,11 @@
         - Jenkins 포트가 8080이라서 webhook url 포트가 8080으로 설정이 되는데, 현재 설치 과정에서는 nginx 80번 포트를 통해 Jenkins를 접속하기 때문에 꼭 80으로 변경해줘야 한다.
 
         <img width="935" alt="jenkins build trigger" src="https://user-images.githubusercontent.com/44643805/118358954-1114ff80-b5bc-11eb-909b-31810ff477ef.png">
+5. `Build` 탭에서 `Excute shell` 추가
 
-5. `Build` 탭에서 `Execute SonarQube Scanner` 추가
+    ![jenkins excute shell](https://user-images.githubusercontent.com/44643805/120679532-3c607f80-c4d4-11eb-82ee-328e49dbf3cb.png)
+
+6. `Build` 탭에서 `Execute SonarQube Scanner` 추가
     1. Analysis properties의 아래에 내용 추가 ([Analysys parameters](https://docs.sonarqube.org/latest/analysis/analysis-parameters/) 참고)
 
     ```java
