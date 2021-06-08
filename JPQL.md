@@ -2,23 +2,23 @@
 - [집합과 정렬](#집합과-정렬)
 - [TypeQuery, Query](#typequery--query)
 - [결과 조회 API](#결과-조회-api)
-  * [getResultList():](#getresultlist---)
-  * [getSingleResult():](#getsingleresult---)
+  * [getResultList()](#getresultlist)
+  * [getSingleResult()](#getsingleresult)
 - [파라미터 바인딩](#파라미터-바인딩)
   * [이름 기준](#이름-기준)
   * [위치 기준](#위치-기준)
 - [프로젝션](#프로젝션)
-  * [엔티티 프로젝션 (Member entity)](#엔티티-프로젝션--member-entity-)
-  * [엔티티 프로젝션 (Team entity)](#엔티티-프로젝션--team-entity-)
+  * [엔티티 프로젝션 (Member entity)](#엔티티-프로젝션-member-entity)
+  * [엔티티 프로젝션 (Team entity)](#엔티티-프로젝션-team-entity)
   * [임베디드 타입 프로젝션](#임베디드-타입-프로젝션)
   * [스칼라 타입 프로젝션](#스칼라-타입-프로젝션)
     + [여러 값 조회](#여러-값-조회)
   * [페이징 API](#페이징-api)
-    + [setFirstResult(int startPosition())](#setfirstresult-int-startposition---)
-    + [setMaxResult(int maxResult())](#setmaxresult-int-maxresult---)
+    + [setFirstResult(int startPosition())](#setfirstresultint-startposition)
+    + [setMaxResult(int maxResult())](#setmaxresultint-maxresult)
   * [조인](#--)
-    + [내부 조인([INNER] JOIN)](#내부-조인--inner--join-)
-    + [외부 조인([OUTER] JOIN)](#외부-조인--outer--join-)
+    + [내부 조인([INNER] JOIN)](#내부-조인inner-join)
+    + [외부 조인([OUTER] JOIN)](#외부-조인outer-join)
     + [세타 조인](#세타-조인)
     + [ON 절](#on-절)
   * [서브 쿼리](#서브-쿼리)
@@ -37,15 +37,15 @@
   * [묵시적 조인](#묵시적-조언)
   * [경로 탐색을 사용한 묵시적 조인 시 주의사항](#경로-탐색을-사용한-묵시적-조인-시-주의사항)
 - [Fetch join](#fetch-join)
-  * [@ManyToOne Fetch join](#-manytoone-fetch-join)
-  * [@OneToMany Fetch join](#-onetomany-fetch-join)
+  * [@ManyToOne Fetch join](#manytoone-fetch-join)
+  * [@OneToMany Fetch join](#onetomany-fetch-join)
   * [Fetch join의 특징과 한계](#fetch-join의-특징과-한계)
-    + [Fetch join 대상에는 **별칭을 줄 수 없다.**](#fetch-join--------------------)
-    + [**둘 이상의 Collection은 Fetch join할 수 없다.**](#--------collection--fetch-join--------)
-    + [**Collection을 Fetch join하면 페이징 API(setFirstResult, setMaxResults)를 사용할 수 없다.**](#--collection--fetch-join-------api-setfirstresult--setmaxresults-------------)
+    + [Fetch join 대상에는 **별칭을 줄 수 없다.](#fetch-join-대상에는-별칭을-줄-수-없다)
+    + [둘 이상의 Collection은 Fetch join할 수 없다.](#둘-이상의-collection은-fetch-join할-수-없다)
+    + [Collection을 Fetch join하면 페이징 API(setFirstResult, setMaxResults)를 사용할 수 없다.**](#collection을-fetch-join하면-페이징-apisetfirstresult-setmaxresults를-사용할-수-없다)
 - [다형성 쿼리](#다형성-쿼리)
-  * [**TYPE**](#--type--)
-  * [**TREAT(JPA 2.1)**](#--treat-jpa-21---)
+  * [TYPE](#type)
+  * [TREAT(JPA 2.1)](#treatjpa-21)
 - [엔티티 직접 사용](#엔티티-직접-사용)
   * [기본키 값](#기본-키-값)
   * [외래키 값](#외래키-값)
@@ -129,13 +129,13 @@
 
 # 결과 조회 API
 
-## getResultList():
+## getResultList()
 
 - **결과가 하나 이상일 때**, 결과가 담긴 리스트 반환
 - **결과가 없으면**, 빈 리스트 반환
     - `NullPointerException`을 걱정할 필요가 없다.
 
-## getSingleResult():
+## getSingleResult()
 
 - **결과가 정확히 하나일 경우에만**, 단일 객체 반환
 - **결과가 없으면**: `javax.persistence.NoResultException`
