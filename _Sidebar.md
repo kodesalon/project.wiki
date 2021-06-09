@@ -27,3 +27,4 @@
 - [Logback 설정](https://github.com/kodesalon/project/wiki/Logback-%EC%84%A4%EC%A0%95)
 ### jpa
 - [OSIV](https://github.com/kodesalon/project/wiki/OSIV)
+- [JPQL](https://github.com/kodesalon/project/wiki/JPQL)
