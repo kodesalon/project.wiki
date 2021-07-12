@@ -32,3 +32,5 @@
 ### jpa
 - [OSIV](https://github.com/kodesalon/project/wiki/OSIV)
 - [JPQL](https://github.com/kodesalon/project/wiki/JPQL)
+### JWT
+- [JWT](https://github.com/kodesalon/project/wiki/JWT)
