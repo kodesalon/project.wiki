@@ -32,5 +32,6 @@
 ### jpa
 - [OSIV](https://github.com/kodesalon/project/wiki/OSIV)
 - [JPQL](https://github.com/kodesalon/project/wiki/JPQL)
+- [더보기 방식](https://github.com/kodesalon/project/wiki/Page-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
 ### JWT
 - [JWT](https://github.com/kodesalon/project/wiki/JWT)
