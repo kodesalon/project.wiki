@@ -14,7 +14,7 @@
 - [7월 12일](https://github.com/kodesalon/project/wiki/7%EC%9B%94-12%EC%9D%BC)
 - [7월 27일](https://github.com/kodesalon/project/wiki/7%EC%9B%94-22%EC%9D%BC)
 - [8월 3일](https://github.com/kodesalon/project/wiki/8%EC%9B%94-3%EC%9D%BC)
-- [8월 9일[(https://github.com/kodesalon/project/wiki/8%EC%9B%94-9%EC%9D%BC)
+- [8월 9일](https://github.com/kodesalon/project/wiki/8%EC%9B%94-9%EC%9D%BC)
 ### 마크다운
 - [마크다운 문법](https://github.com/kodesalon/project/wiki/Mardown-%EB%AC%B8%EB%B2%95)
 ### Wiki
