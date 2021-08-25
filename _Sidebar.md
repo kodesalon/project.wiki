@@ -32,7 +32,7 @@
 - [AWS CodeDeploy](https://github.com/kodesalon/project/wiki/CodeDeploy)
 ### Log
 - [Logback 설정](https://github.com/kodesalon/project/wiki/Logback-%EC%84%A4%EC%A0%95)
-### jpa
+### Jpa
 - [OSIV](https://github.com/kodesalon/project/wiki/OSIV)
 - [JPQL](https://github.com/kodesalon/project/wiki/JPQL)
 - [더보기 방식](https://github.com/kodesalon/project/wiki/Page-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
